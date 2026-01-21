@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Scatch</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+  <div class="w-full max-w-6xl bg-white rounded-lg shadow-md p-10">
+    
+    <!-- Header -->
+    <!-- <h1 class="text-xl font-semibold text-gray-700 mb-10">Scatch</h1> -->
+
+    <!-- Main Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-20">
+
+      <!-- LEFT : REGISTER -->
+      <div>
+        <h2 class="text-3xl font-semibold mb-2">
+          welcome 
+        </h2>
+        <p class="text-gray-500 mb-6">create your account</p>
+
+        <form action="/create" method="post" class="space-y-4">
+          <input 
+            type="text" 
+            name="name"
+            placeholder="Full Name"
+            class="w-full border rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+          />
+
+          <input 
+            type="email" 
+            name="email"
+            placeholder="Email"
+            class="w-full border rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+          />
+
+          <input 
+            type="password" 
+            name="password"
+            placeholder="Password"
+            class="w-full border rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+          />
+
+          <button 
+            class="bg-blue-600 text-white px-6 py-2 rounded-md hover:bg-blue-700">
+            Create My Account
+          </button>
+        </form>
+      </div>
+
+      <!-- RIGHT : LOGIN -->
+      <div>
+        <h2 class="text-xl font-semibold mb-6">Login Your Account</h2>
+
+        <form action="/login" method="post" class="space-y-4">
+          <input 
+            type="email" 
+            name="email"
+            placeholder="Email"
+            class="w-full border rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+          />
+
+          <input 
+            type="password" 
+            name="password"
+            placeholder="Password"
+            class="w-full border rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+          />
+
+          <button 
+            class="bg-blue-600 text-white px-6 py-2 rounded-md hover:bg-blue-700">
+            Login
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
